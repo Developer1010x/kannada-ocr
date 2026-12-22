@@ -1,0 +1,534 @@
+{
+ "summary": {
+  "engine, greedy": {
+   "cer": 0.07202846975088968,
+   "akshara_cer": 0.11072961373390558
+  },
+  "engine, beam": {
+   "cer": 0.054709371293001186,
+   "akshara_cer": 0.07948497854077254
+  },
+  "tesseract fast, psm 3": {
+   "cer": 0.11449584816132859,
+   "akshara_cer": 0.15759656652360515
+  },
+  "tesseract fast, psm 6": {
+   "cer": 0.08759193357058126,
+   "akshara_cer": 0.12489270386266095
+  },
+  "tesseract best, psm 3": {
+   "cer": 0.11288256227758008,
+   "akshara_cer": 0.15296137339055793
+  },
+  "tesseract best, psm 6": {
+   "cer": 0.08559905100830367,
+   "akshara_cer": 0.12154506437768241
+  }
+ },
+ "pages": [
+  {
+   "id": "00",
+   "title": "ಪುಟ:AAHVANA.pdf/೬೧",
+   "engine, greedy": {
+    "cer": 0.0208105147864184,
+    "akshara_cer": 0.02403204272363151
+   },
+   "engine, beam": {
+    "cer": 0.018619934282584884,
+    "akshara_cer": 0.020026702269692925
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.03176341730558598,
+    "akshara_cer": 0.029372496662216287
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.03176341730558598,
+    "akshara_cer": 0.029372496662216287
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.028477546549835708,
+    "akshara_cer": 0.0267022696929239
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.029572836801752465,
+    "akshara_cer": 0.028037383177570093
+   }
+  },
+  {
+   "id": "01",
+   "title": "ಪುಟ:Hosa belaku.pdf/೫೫",
+   "engine, greedy": {
+    "cer": 0.07337526205450734,
+    "akshara_cer": 0.1157495256166983
+   },
+   "engine, beam": {
+    "cer": 0.040880503144654086,
+    "akshara_cer": 0.06072106261859583
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.14465408805031446,
+    "akshara_cer": 0.19924098671726756
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.10272536687631027,
+    "akshara_cer": 0.14990512333965844
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.13731656184486374,
+    "akshara_cer": 0.1935483870967742
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.09958071278825996,
+    "akshara_cer": 0.1442125237191651
+   }
+  },
+  {
+   "id": "02",
+   "title": "ಪುಟ:KELAVU SANNA KATHEGALU.pdf/೧೧",
+   "engine, greedy": {
+    "cer": 0.0735080058224163,
+    "akshara_cer": 0.13175230566534915
+   },
+   "engine, beam": {
+    "cer": 0.05822416302765648,
+    "akshara_cer": 0.1080368906455863
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.10334788937409024,
+    "akshara_cer": 0.14492753623188406
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.05021834061135371,
+    "akshara_cer": 0.07114624505928854
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.10844250363901019,
+    "akshara_cer": 0.14492753623188406
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.03275109170305677,
+    "akshara_cer": 0.04743083003952569
+   }
+  },
+  {
+   "id": "03",
+   "title": "ಪುಟ:Yugaantara - Gokaak.pdf/೧೭",
+   "engine, greedy": {
+    "cer": 0.2871024734982332,
+    "akshara_cer": 0.35906040268456374
+   },
+   "engine, beam": {
+    "cer": 0.27385159010600707,
+    "akshara_cer": 0.33221476510067116
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.16784452296819788,
+    "akshara_cer": 0.2332214765100671
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.1166077738515901,
+    "akshara_cer": 0.16610738255033558
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.17314487632508835,
+    "akshara_cer": 0.2332214765100671
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.11925795053003534,
+    "akshara_cer": 0.16275167785234898
+   }
+  },
+  {
+   "id": "04",
+   "title": "ಪುಟ:ಅಕ್ಬರ್ ಬೀರಬಲ ಚಾತುರ್ಯವಾದ ವಿನೋದ ಕಥೆಗಳು.djvu/೧೭೧",
+   "engine, greedy": {
+    "cer": 0.10507246376811594,
+    "akshara_cer": 0.1659919028340081
+   },
+   "engine, beam": {
+    "cer": 0.07101449275362319,
+    "akshara_cer": 0.09851551956815115
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.22318840579710145,
+    "akshara_cer": 0.2941970310391363
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.2028985507246377,
+    "akshara_cer": 0.27125506072874495
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.2289855072463768,
+    "akshara_cer": 0.28205128205128205
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.1963768115942029,
+    "akshara_cer": 0.2564102564102564
+   }
+  },
+  {
+   "id": "05",
+   "title": "ಪುಟ:ಅಜಿತ ಕುಮಾರ.djvu/೬೩",
+   "engine, greedy": {
+    "cer": 0.04908565928777671,
+    "akshara_cer": 0.05536332179930796
+   },
+   "engine, beam": {
+    "cer": 0.023099133782483156,
+    "akshara_cer": 0.01730103806228374
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.05774783445620789,
+    "akshara_cer": 0.07785467128027682
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.05389797882579403,
+    "akshara_cer": 0.06747404844290658
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.059672762271414825,
+    "akshara_cer": 0.08131487889273356
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.05293551491819057,
+    "akshara_cer": 0.07093425605536333
+   }
+  },
+  {
+   "id": "06",
+   "title": "ಪುಟ:ಕನ್ನಡದ ಬಾವುಟ.djvu/೭೭",
+   "engine, greedy": {
+    "cer": 0.02494802494802495,
+    "akshara_cer": 0.04481434058898848
+   },
+   "engine, beam": {
+    "cer": 0.02079002079002079,
+    "akshara_cer": 0.03969270166453265
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.036729036729036726,
+    "akshara_cer": 0.058898847631242
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.036729036729036726,
+    "akshara_cer": 0.058898847631242
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.030492030492030493,
+    "akshara_cer": 0.0499359795134443
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.030492030492030493,
+    "akshara_cer": 0.0499359795134443
+   }
+  },
+  {
+   "id": "07",
+   "title": "ಪುಟ:ಚಂದ್ರಮತಿ.djvu/೨೨",
+   "engine, greedy": {
+    "cer": 0.04758064516129032,
+    "akshara_cer": 0.07882534775888717
+   },
+   "engine, beam": {
+    "cer": 0.03387096774193549,
+    "akshara_cer": 0.05564142194744977
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.07258064516129033,
+    "akshara_cer": 0.10046367851622875
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.07258064516129033,
+    "akshara_cer": 0.10046367851622875
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.050806451612903224,
+    "akshara_cer": 0.080370942812983
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.050806451612903224,
+    "akshara_cer": 0.080370942812983
+   }
+  },
+  {
+   "id": "08",
+   "title": "ಪುಟ:ನನ್ನ ಸಂಸಾರ.djvu/೪೬",
+   "engine, greedy": {
+    "cer": 0.0777479892761394,
+    "akshara_cer": 0.12875
+   },
+   "engine, beam": {
+    "cer": 0.05160857908847185,
+    "akshara_cer": 0.08
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.12064343163538874,
+    "akshara_cer": 0.1725
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.08310991957104558,
+    "akshara_cer": 0.12375
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.09115281501340483,
+    "akshara_cer": 0.1475
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.0690348525469169,
+    "akshara_cer": 0.11375
+   }
+  },
+  {
+   "id": "09",
+   "title": "ಪುಟ:ನಿತ್ಯ ನೇಮಾವಲಿ.pdf/೬೨",
+   "engine, greedy": {
+    "cer": 0.0989010989010989,
+    "akshara_cer": 0.17857142857142858
+   },
+   "engine, beam": {
+    "cer": 0.11355311355311355,
+    "akshara_cer": 0.2
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.21611721611721613,
+    "akshara_cer": 0.31785714285714284
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.21062271062271062,
+    "akshara_cer": 0.31785714285714284
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.1813186813186813,
+    "akshara_cer": 0.28214285714285714
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.16666666666666666,
+    "akshara_cer": 0.26785714285714285
+   }
+  },
+  {
+   "id": "10",
+   "title": "ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೪",
+   "engine, greedy": {
+    "cer": 0.03829029385574354,
+    "akshara_cer": 0.07142857142857142
+   },
+   "engine, beam": {
+    "cer": 0.016918967052537846,
+    "akshara_cer": 0.030844155844155844
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.15405164737310775,
+    "akshara_cer": 0.19967532467532467
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.11843276936776491,
+    "akshara_cer": 0.16071428571428573
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.1558325912733749,
+    "akshara_cer": 0.18506493506493507
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.08726625111308994,
+    "akshara_cer": 0.11038961038961038
+   }
+  },
+  {
+   "id": "11",
+   "title": "ಪುಟ:ಭವತೀ ಕಾತ್ಯಾಯನೀ.djvu/೫೯",
+   "engine, greedy": {
+    "cer": 0.04476776720761052,
+    "akshara_cer": 0.08404255319148936
+   },
+   "engine, beam": {
+    "cer": 0.02630106323447118,
+    "akshara_cer": 0.0425531914893617
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.05484051482932289,
+    "akshara_cer": 0.08617021276595745
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.05931729155008394,
+    "akshara_cer": 0.09148936170212765
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.08114157806379407,
+    "akshara_cer": 0.1127659574468085
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.08785674314493565,
+    "akshara_cer": 0.12446808510638298
+   }
+  },
+  {
+   "id": "12",
+   "title": "ಪುಟ:ಭಾರತೀಯರ ಇತಿಹಾಸ (ಪ್ರಾಚೀನ).djvu/೧೧೫",
+   "engine, greedy": {
+    "cer": 0.09282700421940929,
+    "akshara_cer": 0.17891373801916932
+   },
+   "engine, beam": {
+    "cer": 0.059915611814345994,
+    "akshara_cer": 0.10862619808306709
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.1831223628691983,
+    "akshara_cer": 0.2747603833865815
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.1080168776371308,
+    "akshara_cer": 0.1900958466453674
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.17468354430379746,
+    "akshara_cer": 0.25878594249201275
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.1291139240506329,
+    "akshara_cer": 0.20447284345047922
+   }
+  },
+  {
+   "id": "13",
+   "title": "ಪುಟ:ಯಕ್ಷಗಾನ ಮಕರಂದ.pdf/೭",
+   "engine, greedy": {
+    "cer": 0.0829103214890017,
+    "akshara_cer": 0.12539184952978055
+   },
+   "engine, beam": {
+    "cer": 0.043993231810490696,
+    "akshara_cer": 0.06426332288401254
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.1700507614213198,
+    "akshara_cer": 0.22413793103448276
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.06429780033840947,
+    "akshara_cer": 0.10188087774294671
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.16074450084602368,
+    "akshara_cer": 0.21473354231974923
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.06429780033840947,
+    "akshara_cer": 0.10031347962382445
+   }
+  },
+  {
+   "id": "14",
+   "title": "ಪುಟ:ರಮಾನಂದ.djvu/೭೬",
+   "engine, greedy": {
+    "cer": 0.05605381165919283,
+    "akshara_cer": 0.09274193548387097
+   },
+   "engine, beam": {
+    "cer": 0.05044843049327354,
+    "akshara_cer": 0.08064516129032258
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.13340807174887892,
+    "akshara_cer": 0.18346774193548387
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.12556053811659193,
+    "akshara_cer": 0.17540322580645162
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.13228699551569506,
+    "akshara_cer": 0.17943548387096775
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.10874439461883408,
+    "akshara_cer": 0.16129032258064516
+   }
+  },
+  {
+   "id": "15",
+   "title": "ಪುಟ:ಶ್ರೀರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ಚರಿತ್ರೆ.djvu/೧೨೨",
+   "engine, greedy": {
+    "cer": 0.07805907172995781,
+    "akshara_cer": 0.13333333333333333
+   },
+   "engine, beam": {
+    "cer": 0.07489451476793249,
+    "akshara_cer": 0.12727272727272726
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.0770042194092827,
+    "akshara_cer": 0.1292929292929293
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.07805907172995781,
+    "akshara_cer": 0.13131313131313133
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.0949367088607595,
+    "akshara_cer": 0.15353535353535352
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.09599156118143459,
+    "akshara_cer": 0.15555555555555556
+   }
+  },
+  {
+   "id": "16",
+   "title": "ಪುಟ:ಸಂತಾಪಕ.djvu/೬೪",
+   "engine, greedy": {
+    "cer": 0.03212520593080725,
+    "akshara_cer": 0.04219409282700422
+   },
+   "engine, beam": {
+    "cer": 0.029654036243822075,
+    "akshara_cer": 0.03938115330520394
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.10955518945634267,
+    "akshara_cer": 0.1589310829817159
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.05848434925864909,
+    "akshara_cer": 0.08579465541490858
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.12191103789126853,
+    "akshara_cer": 0.16736990154711673
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.09390444810543658,
+    "akshara_cer": 0.13361462728551335
+   }
+  },
+  {
+   "id": "17",
+   "title": "ಪುಟ:ಹಗಲಿರುಳು.djvu/೫೪",
+   "engine, greedy": {
+    "cer": 0.03899268887083672,
+    "akshara_cer": 0.06865671641791045
+   },
+   "engine, beam": {
+    "cer": 0.026807473598700244,
+    "akshara_cer": 0.04477611940298507
+   },
+   "tesseract fast, psm 3": {
+    "cer": 0.07392363931762795,
+    "akshara_cer": 0.10746268656716418
+   },
+   "tesseract fast, psm 6": {
+    "cer": 0.08123476848090982,
+    "akshara_cer": 0.11940298507462686
+   },
+   "tesseract best, psm 3": {
+    "cer": 0.06823720552396426,
+    "akshara_cer": 0.0955223880597015
+   },
+   "tesseract best, psm 6": {
+    "cer": 0.07229894394800974,
+    "akshara_cer": 0.10298507462686567
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "path": "notosanskannada/NotoSansKannada.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/notosanskannada",
+    "sha256": "cca4f3b3a8cb12fb261f1b43baf5d2f7f59d90fe123d41f0065ed3a183997ec9"
+  },
+  {
+    "path": "notoserifkannada/NotoSerifKannada.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/notoserifkannada",
+    "sha256": "3d97c98dd59251a85fcc6e95edf9be02b60147e92486927390247f1cd4d5eb37"
+  },
+  {
+    "path": "balootamma2/BalooTamma2.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/balootamma2",
+    "sha256": "364e7b33fafe3f94eb121b4db36423e1b0fbef278af0b1a8d3643c65567b9d3c"
+  },
+  {
+    "path": "benne/Benne-Regular.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/benne",
+    "sha256": "681a3aadbde40f411b34bf6fb555971b1d6c1e979adf7eea5793f9bdd5ec7f3d"
+  },
+  {
+    "path": "anekkannada/AnekKannada.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/anekkannada",
+    "sha256": "6808783ecb95edd948c928ff394953256eed78bdb71dd1fd96eccaa4da05a330"
+  },
+  {
+    "path": "akayakanadaka/AkayaKanadaka-Regular.ttf",
+    "split": "train",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/akayakanadaka",
+    "sha256": "7891840f8c14326220aafd73f599f592bf44c60e4f8882bcf7c57426d62e9427"
+  },
+  {
+    "path": "ebgaramond/EBGaramond.ttf",
+    "split": "train",
+    "script": "en",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/ebgaramond",
+    "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+  },
+  {
+    "path": "crimsontext/CrimsonText-Regular.ttf",
+    "split": "train",
+    "script": "en",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/crimsontext",
+    "sha256": "48e6c5d5ad1d01599d374ecb817e15890d1feb3b8a3a88e527d44c90389e1f06"
+  },
+  {
+    "path": "tirokannada/TiroKannada-Regular.ttf",
+    "split": "heldout",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/tirokannada",
+    "sha256": "5543779e9eaecf5fcafc2275b37cddd70eddb7352af35da028ab8228b4593050"
+  },
+  {
+    "path": "hubballi/Hubballi-Regular.ttf",
+    "split": "heldout",
+    "script": "kn",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/hubballi",
+    "sha256": "e51ad77d40b5adccd6c6ca537863ef4e364bd374c56593e007fbf5402a9a1cdd"
+  },
+  {
+    "path": "lora/Lora.ttf",
+    "split": "heldout",
+    "script": "en",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/lora",
+    "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
+  }
+]

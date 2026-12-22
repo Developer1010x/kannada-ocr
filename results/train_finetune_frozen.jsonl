@@ -1,0 +1,9 @@
+{"config": {"name": "finetune", "init_from": "runs/synthetic/last.pt", "real_share": 0.5, "seed": 2, "hidden": 224, "batch_size": 64, "lr": 0.0003, "weight_decay": 0.01, "warmup": 50, "steps": 800, "max_minutes": 10, "kannada_share": 0.8, "workers": 2, "val_every": 400, "val_lines": 200, "freeze_batchnorm": true}, "params": 3102591, "device": "mps", "torch": "2.16.0", "python": "3.12.14"}
+{"step": 100, "loss": 0.1795, "min": 2.17}
+{"step": 200, "loss": 0.0894, "min": 3.81}
+{"step": 300, "loss": 0.0916, "min": 5.56}
+{"step": 400, "loss": 0.0589, "min": 7.22}
+{"step": 400, "val": {"kn": {"cer": 0.0065254313041923665, "akshara_cer": 0.011837911670966763, "wer": 0.046681254558716266, "exact": 0.775, "n": 200, "ref_chars": 11187}, "en": {"cer": 0.00506842372022301, "akshara_cer": 0.00506842372022301, "wer": 0.02410518626734843, "exact": 0.89, "n": 200, "ref_chars": 7892}}}
+{"step": 500, "loss": 0.0663, "min": 9.45}
+{"step": 534, "val": {"kn": {"cer": 0.006436041834271922, "akshara_cer": 0.01138260737592958, "wer": 0.046681254558716266, "exact": 0.785, "n": 200, "ref_chars": 11187}, "en": {"cer": 0.004688291941206285, "akshara_cer": 0.004688291941206285, "wer": 0.022644265887509132, "exact": 0.895, "n": 200, "ref_chars": 7892}}}
+{"done": 534, "minutes": 10.31}

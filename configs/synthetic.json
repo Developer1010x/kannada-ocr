@@ -1,0 +1,15 @@
+{
+  "name": "synthetic",
+  "seed": 1,
+  "hidden": 224,
+  "batch_size": 64,
+  "lr": 0.0015,
+  "weight_decay": 0.01,
+  "warmup": 200,
+  "steps": 3600,
+  "max_minutes": 42,
+  "kannada_share": 0.8,
+  "workers": 2,
+  "val_every": 500,
+  "val_lines": 200
+}

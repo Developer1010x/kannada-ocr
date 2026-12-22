@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.DS_Store
+dist/
+data/raw/
+data/text/train.*.txt
+runs/

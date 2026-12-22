@@ -1,0 +1,5 @@
+greedy: load 0.02 s
+  word 4.1 ms (n=197), page 676 ms (n=18)
+beam: load 0.31 s
+  word 4.0 ms (n=197), page 813 ms (n=18)
+tesseract process, 2 threads: page 1717 ms (n=18)
